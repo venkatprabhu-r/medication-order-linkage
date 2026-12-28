@@ -1,0 +1,31 @@
+{
+  "source": "MIMIC-IV Clinical Database Demo v2.2, doi:10.13026/dp1f-ex47",
+  "scope": "Descriptive feasibility counts on all recoverable events. No fitted model.",
+  "all_events": 35835,
+  "recoverable_events": 28710,
+  "recoverable_patients": 65,
+  "recoverable_admissions": 157,
+  "reference_order_groups": 6162,
+  "largest_patient_contribution": 3259,
+  "candidate_count_min_median_max": [
+    7,
+    92.0,
+    265
+  ],
+  "candidate_pairs": 3090019,
+  "counts": {
+    "complete_but_unlinked": 108,
+    "correct_unique_alternate_order_id": 22263,
+    "correct_unique_name_match": 11498,
+    "incomplete_key": 7017,
+    "multiple_name_matches": 15601,
+    "no_normalized_event_name": 1247,
+    "prescription_rows": 18087,
+    "reference_in_multiple_matches": 14863,
+    "unique_alternate_order_id": 22317,
+    "unique_name_match": 11542,
+    "zero_name_matches": 1567
+  },
+  "unique_name_coverage": 0.40202,
+  "unique_name_precision": 0.996188
+}

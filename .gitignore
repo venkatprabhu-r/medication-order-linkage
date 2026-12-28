@@ -1,0 +1,7 @@
+# Restrict tracked files to the reviewable source and aggregate outputs.
+*
+!.gitignore
+!README.md
+!check_feasibility.py
+!test_linkage.py
+!feasibility.json
